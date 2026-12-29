@@ -1,0 +1,13 @@
+{
+  "name": "assignment-1-product-management-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Product management REST API with in-memory CRUD operations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "assignment-4-railway-booking-graphql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Railway ticket booking API with nested GraphQL relationships",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.10.3"
+  }
+}

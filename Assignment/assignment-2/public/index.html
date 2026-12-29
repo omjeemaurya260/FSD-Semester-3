@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1e8">
+    <title>Library | Book Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <p class="eyebrow">YOUR PERSONAL CATALOG</p>
+            <h1>Library <span>Management</span></h1>
+            <p>Keep your favorite books organized in one place.</p>
+        </header>
+
+        <main>
+        <section class="card form-section" aria-labelledby="form-title">
+            <div class="section-heading">
+                <div><p class="eyebrow">COLLECTION TOOLS</p><h2 id="form-title">Add a book</h2></div>
+                <span class="book-mark" aria-hidden="true">＋</span>
+            </div>
+            <form id="book-form">
+                <input type="hidden" id="book-id">
+
+                <div class="form-grid">
+                <div class="form-group">
+                    <label for="title">Book title</label>
+                    <input type="text" id="title" placeholder="e.g. The Great Gatsby" maxlength="160" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Author</label>
+                    <input type="text" id="author" placeholder="e.g. F. Scott Fitzgerald" maxlength="120" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Publication Year</label>
+                    <input type="number" id="year" min="0" max="9999" step="1" placeholder="e.g. 1925" required>
+                </div>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" id="submit-btn" class="btn btn-primary">Save book</button>
+                    <button type="button" id="cancel-btn" class="btn btn-secondary hidden">Cancel edit</button>
+                </div>
+            </form>
+            <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="card list-section" aria-labelledby="collection-title">
+            <div class="section-heading collection-heading">
+                <div><p class="eyebrow">ON YOUR SHELF</p><h2 id="collection-title">Book collection</h2></div>
+                <span id="book-count" class="count-badge">0 books</span>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Year</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="books-table-body"></tbody>
+                </table>
+            </div>
+        </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
