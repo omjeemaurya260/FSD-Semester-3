@@ -1,0 +1,11 @@
+{
+  "name": "experiment-6-express-fs",
+  "version": "1.0.0",
+  "main": "fs_modules/server.js",
+  "scripts": {
+    "start": "node fs_modules/server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
